@@ -25,7 +25,8 @@ public class Test {
 			org.testng.Assert.assertTrue(actualUrl != null && actualUrl.toLowerCase().contains("amazon"), "Expected the current URL to contain 'amazon' but was: " + actualUrl);
 		} finally {
 			if (driver != null) {
-				//driver.quit();
+				driver.quit();
+				System.out.println("Browser closed successfully.");
 			}
 		}
 	}
