@@ -27,6 +27,7 @@ public class Test {
 			if (driver != null) {
 				driver.quit();
 				System.out.println("Browser closed successfully.");
+				System.out.println("Test completed successfully.");
 			}
 		}
 	}
